@@ -1,0 +1,2 @@
+# Case study
+A lightweight way to request closure of selected personal applications and later reopen them, without altering Windows services or registry. The original scripts were recovered; no performance results or Windows test results were available. Security review identified state-file trust and execution-policy wrapper risks. The wrappers were withheld; original PowerShell sources were preserved.
